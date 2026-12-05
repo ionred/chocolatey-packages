@@ -1,16 +1,16 @@
 ﻿$ErrorActionPreference = 'Stop';
 
-$version = '159.0.4402.36'
+$version = '159.0.4402.43'
 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   fileType      = 'MSI'
-  url32bit      = 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ed31c23a-f3bc-409d-bdbd-2c9800c4ea46/MicrosoftEdgeBetaEnterpriseX86.msi'
-  url64bit      = 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/bdd0090c-6b7c-4b9b-8797-c346150630d3/MicrosoftEdgeBetaEnterpriseX64.msi'
+  url32bit      = 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/60b5d362-e251-4661-bdc9-2884c6631b1f/MicrosoftEdgeBetaEnterpriseX86.msi'
+  url64bit      = 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c7956f39-f7e3-43e9-bd7d-6231097b2d53/MicrosoftEdgeBetaEnterpriseX64.msi'
   softwareName  = 'Microsoft Edge Beta'
-  checksum32    = '5DDEB63A90ADBEB552E3AFAF193524E3E28AB0BECDD2D66B6F48320CEA072880'
+  checksum32    = '1B43121465E09D3EBDDCFA9DA670DF363FFBF6656A1B4377C351CAE8A147D9BE'
   checksumType  = 'sha256'
-  checksum64    = 'B6EFCA9FCF0DCFF210D73D18C071F3210092559FFC275A1FB999B90564D94B05'
+  checksum64    = 'ECF9F3711943AE50B4586743B07A5D199C011BDA186890A6DE94959530D713D7'
   checksumType64= 'sha256'
   silentArgs    = "/qn /norestart /l*v `"$($env:TEMP)\$($packageName).$($env:chocolateyPackageVersion).MsiInstall.log`""
   validExitCodes= @(0, 3010, 1641)
